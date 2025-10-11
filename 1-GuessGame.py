@@ -7,7 +7,7 @@ print("Guess the number between 1 and 100!")
 
 while True:
     guess = int(input("Enter your guess: "))
-    attempts += 1  # Har guess par count barhao
+    attempts += 1  # Har guess par count bar
 
     if guess < secret_number:
         print("Too low! Try again.")
